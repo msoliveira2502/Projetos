@@ -1771,39 +1771,39 @@ document.getElementById("btnProcessarPdf").addEventListener("click", async funct
 
       if(origem === "Cartão Nu"){
 
-  const regexNu =
-  /(\d{4}-\d{2}-\d{2})\s+(.+?)\s+(-?\d+,\d{2})/g;
-
-  let matchNu;
-
-  while((matchNu = regexNu.exec(textoCompleto)) !== null){
-
-    const dataCompra = matchNu[1];
-    const descricao = matchNu[2].trim();
-
-    const valor =
-      parseFloat(
-        matchNu[3]
-          .replace(".","")
-          .replace(",",".")
-      );
-
-    if(
-      descricao.toUpperCase().includes("PAGAMENTO RECEBIDO")
-    ) continue;
-
-    if(valor <= 0) continue;
-
-    itensExtraidosPdf.push({
-      data:dataCompra,
-      descricao:descricao,
-      categoria:"Cartões",
-      subcategoria:classificarMicroGrupo(descricao),
-      origem:origem,
-      valor:valor
-    });
-  }
-}
+          const regexNu =
+          /(\d{4}-\d{2}-\d{2})\s+(.+?)\s+(-?\d+,\d{2})/g;
+        
+          let matchNu;
+        
+          while((matchNu = regexNu.exec(textoCompleto)) !== null){
+        
+            const dataCompra = matchNu[1];
+            const descricao = matchNu[2].trim();
+        
+            const valor =
+              parseFloat(
+                matchNu[3]
+                  .replace(".","")
+                  .replace(",",".")
+              );
+        
+            if(
+              descricao.toUpperCase().includes("PAGAMENTO RECEBIDO")
+            ) continue;
+        
+            if(valor <= 0) continue;
+        
+            itensExtraidosPdf.push({
+              data:dataCompra,
+              descricao:descricao,
+              categoria:"Cartões",
+              subcategoria:classificarMicroGrupo(descricao),
+              origem:origem,
+              valor:valor
+            });
+          }
+        }
 
 
       // Padrão 1: DD/MM (BB e Bradesco) com suporte opcional a "BR" e "R$" antes do valor
