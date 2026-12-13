@@ -137,7 +137,6 @@ let lancamentos = [
   {"data":"2026-11-02","descricao":"RonaldoSanfelice   BOMBINHAS (Cartão Bradesco)","categoria":"Cartões","valor":82.5,"subcategoria":"Outras despesas"},
   {"data":"2026-11-02","descricao":"JIM.COM 48449092 SIDNALDO   BOMBINHAS (Cartão Bradesco)","categoria":"Cartões","valor":30,"subcategoria":"Outras despesas"},
   {"data":"2026-11-02","descricao":"RODOSNACK GPN RESTAURA   BALNEARIO PIC (Cartão Bradesco)","categoria":"Cartões","valor":217.56,"subcategoria":"Outras despesas"},
-  {"data":"2026-11-06","descricao":"Cartão Nu","categoria":"Cartões","valor":3375.45},
   {"data":"2026-11-06","descricao":"FAZENDA RIO GDE 27 01/03   FAZENDA RIO G (Cartão Bradesco)","categoria":"Cartões","valor":119.66,"subcategoria":"Cuidados Pessoais/Serviços"},
   {"data":"2026-11-07","descricao":"POUSADA DO RIACHO   05/06   BARREIRINHAS (Cartão Bradesco)","categoria":"Cartões","valor":278.5,"subcategoria":"Viagens/Hospedagem"},
   {"data":"2026-11-08","descricao":"IBIS OSASCO   03/03   OSASCO (Cartão Bradesco)","categoria":"Cartões","valor":72.1,"subcategoria":"Viagens/Hospedagem"},
